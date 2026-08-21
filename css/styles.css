@@ -409,6 +409,17 @@ body.is-loading { overflow: hidden; }
   -webkit-mask-image: radial-gradient(circle at 76% 32%, black, transparent 62%);
   mask-image: radial-gradient(circle at 76% 32%, black, transparent 62%);
 }
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('/img/dna-strand-claro.jpg');
+  background-size: cover;
+  background-position: center right;
+  opacity: 0.6;
+  -webkit-mask-image: radial-gradient(circle at 88% 18%, black, transparent 48%);
+  mask-image: radial-gradient(circle at 88% 18%, black, transparent 48%);
+}
 .blob {
   position: absolute;
   border-radius: 50%;
@@ -603,6 +614,21 @@ body.is-loading { overflow: hidden; }
 }
 .section > .container { width: 100%; }
 .section-alt { background: var(--bg-alt); }
+.section-photo { position: relative; overflow: hidden; }
+.section-photo::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: var(--section-photo);
+  background-size: cover;
+  background-position: center;
+  opacity: 0.12;
+  -webkit-mask-image: radial-gradient(circle at var(--section-photo-pos, 85% 15%), black, transparent 45%);
+  mask-image: radial-gradient(circle at var(--section-photo-pos, 85% 15%), black, transparent 45%);
+}
+.section-photo > .container { position: relative; z-index: 1; }
 .section-head { max-width: 660px; margin: 0 auto 68px; text-align: center; }
 .section-head.align-left { margin-left: 0; text-align: left; }
 .section-head h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
@@ -686,7 +712,10 @@ body.is-loading { overflow: hidden; }
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: linear-gradient(160deg, var(--blue-deep), #050b3d 80%);
+  background:
+    linear-gradient(160deg, rgba(2,8,80,0.9), rgba(5,11,61,0.94) 80%),
+    url('/img/dna-render.jpg') center right / cover no-repeat,
+    linear-gradient(160deg, var(--blue-deep), #050b3d 80%);
 }
 .h-scroll-pin::before {
   content: '';
@@ -979,7 +1008,10 @@ body.is-loading { overflow: hidden; }
 
 /* ---------- Contact ---------- */
 .section-dark {
-  background: linear-gradient(160deg, var(--blue-deep), #050b3d 70%);
+  background:
+    linear-gradient(160deg, rgba(2,8,80,0.68), rgba(5,11,61,0.82) 70%),
+    url('/img/banner-tubos-ensayo.jpg') center / cover no-repeat,
+    linear-gradient(160deg, var(--blue-deep), #050b3d 70%);
   position: relative;
   overflow: hidden;
   padding: 120px 0;
@@ -1115,7 +1147,10 @@ body.is-loading { overflow: hidden; }
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background: var(--ink);
+  background:
+    linear-gradient(180deg, rgba(5,7,15,0.72), rgba(5,7,15,0.88)),
+    url('/img/industria-farmaceutica.jpg') center / cover no-repeat,
+    var(--ink);
   color: rgba(255,255,255,0.65);
   overflow: hidden;
 }
