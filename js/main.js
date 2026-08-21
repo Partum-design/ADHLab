@@ -41,10 +41,17 @@
 
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  var scrollProgressBar = document.getElementById('scrollProgressBar');
+
   function onScroll() {
     var scrolled = window.scrollY > 12;
     if (header) header.classList.toggle('scrolled', scrolled);
     if (backToTop) backToTop.classList.toggle('visible', window.scrollY > 480);
+    if (scrollProgressBar) {
+      var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      var pct = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+      scrollProgressBar.style.width = pct + '%';
+    }
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
@@ -142,6 +149,21 @@
       var offset = Math.min(window.scrollY * 0.08, 40);
       heroPhoto.style.transform = 'translateY(' + offset + 'px) scale(1.04)';
     }, { passive: true });
+  }
+
+  /* ---------------- Hero photo tilt (mouse) ---------------- */
+  var heroVisual = document.querySelector('.hero-visual');
+  var heroFrame = heroVisual && heroVisual.querySelector('.hero-photo-frame');
+  if (heroVisual && heroFrame && !reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    heroVisual.addEventListener('mousemove', function (e) {
+      var rect = heroVisual.getBoundingClientRect();
+      var px = (e.clientX - rect.left) / rect.width - 0.5;
+      var py = (e.clientY - rect.top) / rect.height - 0.5;
+      heroFrame.style.transform = 'rotateY(' + (px * 8) + 'deg) rotateX(' + (py * -8) + 'deg)';
+    });
+    heroVisual.addEventListener('mouseleave', function () {
+      heroFrame.style.transform = '';
+    });
   }
 
   /* ---------------- Service filters (servicios page) ---------------- */
