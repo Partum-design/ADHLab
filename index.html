@@ -5,32 +5,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ADH Laboratorio | Análisis de Diagnóstico Humano — Uruapan</title>
 <meta name="description" content="ADH, Análisis de Diagnóstico Humano. Laboratorio clínico en Uruapan, Michoacán. Diagnóstico y prevención de enfermedades con atención de calidad humana y personalizada.">
-<link rel="icon" type="image/png" href="logos/adh-icono-256.png">
+<link rel="canonical" href="/">
+<link rel="icon" type="image/png" href="/logos/adh-icono-256.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="/css/styles.css">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-wc@0.6.3/dist/dotlottie-wc.js"></script>
 </head>
 <body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <div class="preloader-anim">
+      <dotlottie-wc src="https://lottie.host/eff0ac5a-871f-485d-80a1-f425f9a521dc/E2Xc8NknWB.lottie" autoplay loop style="width:100%;height:100%;display:block"></dotlottie-wc>
+    </div>
+    <p class="preloader-word">ADH Laboratorio</p>
+    <div class="preloader-bar"></div>
+  </div>
+</div>
 
 <a class="skip-link" href="#inicio">Ir al contenido</a>
 
 <!-- HEADER -->
 <header class="site-header" id="header">
   <div class="container header-inner">
-    <a href="#inicio" class="brand">
-      <img src="logos/logoacolorazul.png" alt="ADH Análisis de Diagnóstico Humano" class="brand-logo">
+    <a href="/#inicio" class="brand">
+      <img src="/logos/logoacolorazul.png" alt="ADH Análisis de Diagnóstico Humano" class="brand-logo">
     </a>
 
     <nav class="nav" id="nav">
       <ul class="nav-list">
-        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
-        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
-        <li><a href="#estudios" class="nav-link">Estudios</a></li>
-        <li><a href="#confianza" class="nav-link">Por qué ADH</a></li>
-        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        <li><a href="/#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="/#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="/servicios" class="nav-link" data-page-link>Servicios</a></li>
+        <li><a href="/#confianza" class="nav-link">Por qué ADH</a></li>
+        <li><a href="/contacto" class="nav-link" data-page-link>Contacto</a></li>
       </ul>
-      <a href="#contacto" class="btn btn-primary nav-cta">Agenda tu estudio</a>
+      <a href="/contacto" class="btn btn-primary nav-cta">Agenda tu estudio</a>
     </nav>
 
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
@@ -51,35 +65,49 @@
     </div>
     <div class="container hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">Laboratorio clínico en Uruapan, Michoacán</p>
-        <h1>Diagnóstico preciso, <span class="text-accent">prevención</span> con calidad humana</h1>
-        <p class="hero-lead">
+        <p class="eyebrow" data-reveal="fade">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Laboratorio clínico en Uruapan, Michoacán
+        </p>
+        <h1 data-reveal>Diagnóstico preciso, <span class="text-accent">prevención</span> con calidad humana</h1>
+        <p class="hero-lead" data-reveal>
           En ADH combinamos tecnología confiable con atención cercana y personalizada,
           para acompañarte en cada etapa del cuidado de tu salud.
         </p>
-        <div class="hero-actions">
-          <a href="#contacto" class="btn btn-primary btn-lg">Agenda tu estudio</a>
-          <a href="#estudios" class="btn btn-ghost btn-lg">Ver estudios</a>
+        <div class="hero-actions" data-reveal>
+          <a href="/contacto" class="btn btn-primary btn-lg">
+            Agenda tu estudio
+            <svg class="icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="/servicios" class="btn btn-ghost btn-lg">Ver estudios</a>
         </div>
-        <ul class="hero-stats">
+        <ul class="hero-stats" data-reveal>
           <li><strong>+2,500</strong><span>pacientes atendidos</span></li>
           <li><strong>100%</strong><span>atención personalizada</span></li>
           <li><strong>24-48h</strong><span>entrega de resultados*</span></li>
         </ul>
       </div>
-      <div class="hero-visual" aria-hidden="true">
+      <div class="hero-visual" data-reveal="scale">
+        <div class="hero-photo-frame">
+          <img src="https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?auto=format&fit=crop&w=900&q=80" alt="Equipo de laboratorio ADH analizando resultados clínicos" loading="eager">
+        </div>
         <div class="hero-card hero-card-1">
-          <div class="icon-badge">🧬</div>
-          <p class="hero-card-title">Análisis clínicos</p>
-          <p class="hero-card-sub">Resultados confiables</p>
+          <div class="icon-badge">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.69s-7 7.44-7 12.31a7 7 0 0 0 14 0c0-4.87-7-12.31-7-12.31z"/></svg>
+          </div>
+          <div>
+            <p class="hero-card-title">Análisis clínicos</p>
+            <p class="hero-card-sub">Resultados confiables</p>
+          </div>
         </div>
         <div class="hero-card hero-card-2">
-          <div class="icon-badge">🩺</div>
-          <p class="hero-card-title">Atención cercana</p>
-          <p class="hero-card-sub">Trato humano y personal</p>
-        </div>
-        <div class="hero-emblem">
-          <img src="logos/adh-icono.png" alt="" loading="eager">
+          <div class="icon-badge">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <div>
+            <p class="hero-card-title">Atención cercana</p>
+            <p class="hero-card-sub">Trato humano y personal</p>
+          </div>
         </div>
       </div>
     </div>
@@ -88,38 +116,51 @@
   <!-- NOSOTROS -->
   <section class="section" id="nosotros">
     <div class="container about-grid">
-      <div class="about-visual" aria-hidden="true">
+      <div class="about-visual" data-reveal="left">
         <div class="about-frame">
-          <img src="logos/adh-icono.png" alt="Emblema ADH">
+          <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=80" alt="Instalaciones del laboratorio clínico ADH">
+          <div class="about-frame-badge">
+            <img src="/logos/adh-icono.png" alt="">
+            <span>Desde el diagnóstico<br>hasta tu bienestar</span>
+          </div>
         </div>
         <div class="about-accent"></div>
       </div>
       <div class="about-content">
-        <p class="eyebrow">Quiénes somos</p>
-        <h2>Comprometidos con tu salud, desde el primer análisis</h2>
-        <p class="lead-text">
+        <p class="eyebrow" data-reveal="fade">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Quiénes somos
+        </p>
+        <h2 data-reveal>Comprometidos con tu salud, desde el primer análisis</h2>
+        <p class="lead-text" data-reveal>
           Somos una empresa dedicada al diagnóstico y prevención de enfermedades
           de cada uno de nuestros pacientes, con atención de calidad humana y personalizada.
         </p>
         <div class="pillars">
-          <div class="pillar">
-            <div class="pillar-icon">🎯</div>
+          <div class="pillar" data-reveal>
+            <div class="pillar-icon">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
             <div>
               <h3>Misión</h3>
               <p>Brindar servicios de análisis clínicos precisos y oportunos, acompañando a cada
                 paciente con calidez, ética y profesionalismo en cada etapa de su diagnóstico.</p>
             </div>
           </div>
-          <div class="pillar">
-            <div class="pillar-icon">🔭</div>
+          <div class="pillar" data-reveal>
+            <div class="pillar-icon">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
             <div>
               <h3>Visión</h3>
               <p>Ser el laboratorio clínico de referencia en la región, reconocido por
                 la confianza de nuestros pacientes y la calidad humana de nuestro servicio.</p>
             </div>
           </div>
-          <div class="pillar">
-            <div class="pillar-icon">🤝</div>
+          <div class="pillar" data-reveal>
+            <div class="pillar-icon">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            </div>
             <div>
               <h3>Valores</h3>
               <p>Honestidad, calidez humana, precisión y compromiso con el bienestar
@@ -131,93 +172,112 @@
     </div>
   </section>
 
-  <!-- ESTUDIOS / SERVICIOS -->
-  <section class="section section-alt" id="estudios">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Servicios</p>
-        <h2>Estudios y análisis clínicos</h2>
-        <p class="lead-text">
-          Contamos con un amplio catálogo de estudios de laboratorio. Estos son algunos
-          de los más solicitados por nuestros pacientes.
-        </p>
+  <!-- SERVICIOS DESTACADOS — scroll right sticky -->
+  <section class="h-scroll" id="estudios">
+    <div class="h-scroll-pin">
+      <div class="h-scroll-head">
+        <div class="container">
+          <div>
+            <p class="eyebrow eyebrow-light">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M9 2v6L4 18a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-10V2"/><line x1="9" y1="2" x2="15" y2="2"/><line x1="6.5" y1="14" x2="17.5" y2="14"/></svg>
+              Servicios
+            </p>
+            <h2>Estudios y análisis clínicos</h2>
+            <p>Un catálogo amplio de estudios de laboratorio, con la misma precisión y calidez en cada uno.</p>
+          </div>
+          <div class="h-scroll-progress"><div class="h-scroll-progress-bar" id="hScrollBar"></div></div>
+        </div>
       </div>
 
-      <div class="services-grid">
-        <article class="service-card">
-          <div class="service-icon">🩸</div>
-          <h3>Biometría hemática</h3>
-          <p>Evaluación completa de glóbulos rojos, blancos y plaquetas para conocer tu estado general de salud.</p>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🧪</div>
-          <h3>Química sanguínea</h3>
-          <p>Glucosa, colesterol, triglicéridos, función renal y hepática en un solo estudio.</p>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">⚗️</div>
-          <h3>Perfil de lípidos</h3>
-          <p>Evalúa tu riesgo cardiovascular a través del análisis de grasas en sangre.</p>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🦋</div>
-          <h3>Perfil tiroideo</h3>
-          <p>Estudios hormonales para el diagnóstico y seguimiento de la función de tu tiroides.</p>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🤰</div>
-          <h3>Pruebas hormonales y de embarazo</h3>
-          <p>Detección oportuna y seguimiento hormonal con resultados confiables.</p>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🔬</div>
-          <h3>Examen general de orina</h3>
-          <p>Detección de infecciones y evaluación de la función renal de forma rápida y sencilla.</p>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🧫</div>
-          <h3>Cultivos y estudios especializados</h3>
-          <p>Identificación de agentes infecciosos con procesos certificados de laboratorio.</p>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">🏠</div>
-          <h3>Toma de muestra a domicilio</h3>
-          <p>Llevamos el servicio hasta tu hogar u oficina, con la misma calidad y confidencialidad.</p>
-        </article>
+      <div class="h-scroll-viewport">
+        <div class="h-scroll-track">
+          <article class="h-card">
+            <span class="h-card-num">01</span>
+            <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2.69s-7 7.44-7 12.31a7 7 0 0 0 14 0c0-4.87-7-12.31-7-12.31z"/></svg></div>
+            <h3>Biometría hemática</h3>
+            <p>Evaluación completa de glóbulos rojos, blancos y plaquetas para conocer tu estado general de salud.</p>
+            <span class="h-card-tag">Sangre</span>
+          </article>
+          <article class="h-card">
+            <span class="h-card-num">02</span>
+            <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M9 2v6L4 18a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-10V2"/><line x1="9" y1="2" x2="15" y2="2"/><line x1="6.5" y1="14" x2="17.5" y2="14"/></svg></div>
+            <h3>Química sanguínea</h3>
+            <p>Glucosa, colesterol, triglicéridos, función renal y hepática en un solo estudio.</p>
+            <span class="h-card-tag">Sangre</span>
+          </article>
+          <article class="h-card">
+            <span class="h-card-num">03</span>
+            <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+            <h3>Perfil de lípidos</h3>
+            <p>Evalúa tu riesgo cardiovascular a través del análisis de grasas en sangre.</p>
+            <span class="h-card-tag">Cardiovascular</span>
+          </article>
+          <article class="h-card">
+            <span class="h-card-num">04</span>
+            <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/></svg></div>
+            <h3>Perfil tiroideo</h3>
+            <p>Estudios hormonales para el diagnóstico y seguimiento de la función de tu tiroides.</p>
+            <span class="h-card-tag">Hormonal</span>
+          </article>
+          <article class="h-card">
+            <span class="h-card-num">05</span>
+            <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+            <h3>Pruebas hormonales y de embarazo</h3>
+            <p>Detección oportuna y seguimiento hormonal con resultados confiables.</p>
+            <span class="h-card-tag">Hormonal</span>
+          </article>
+          <article class="h-card">
+            <span class="h-card-num">06</span>
+            <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="8.2" r="1" fill="currentColor" stroke="none"/><circle cx="8.2" cy="13.3" r="1" fill="currentColor" stroke="none"/><circle cx="15.8" cy="13.3" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="16.5" r="1" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Cultivos y estudios especializados</h3>
+            <p>Identificación de agentes infecciosos con procesos certificados de laboratorio.</p>
+            <span class="h-card-tag">Especializado</span>
+          </article>
+          <article class="h-card">
+            <span class="h-card-num">07</span>
+            <div class="icon-badge"><svg class="icon" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <h3>Toma de muestra a domicilio</h3>
+            <p>Llevamos el servicio hasta tu hogar u oficina, con la misma calidad y confidencialidad.</p>
+            <span class="h-card-tag">Domicilio</span>
+          </article>
+        </div>
       </div>
 
-      <div class="services-cta">
-        <p>¿No encuentras el estudio que buscas?</p>
-        <a href="#contacto" class="btn btn-primary">Consulta nuestro catálogo completo</a>
-      </div>
+      <p class="h-scroll-hint container">
+        <svg class="icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        Sigue desplazándote para ver todos los estudios
+      </p>
     </div>
   </section>
 
   <!-- POR QUÉ ADH -->
   <section class="section" id="confianza">
     <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Por qué elegirnos</p>
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Por qué elegirnos
+        </p>
         <h2>Confianza, precisión y cercanía</h2>
       </div>
       <div class="trust-grid">
-        <div class="trust-card">
-          <div class="trust-icon">✅</div>
+        <div class="trust-card" data-reveal>
+          <div class="trust-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
           <h3>Resultados confiables</h3>
           <p>Procesos rigurosos que garantizan precisión en cada análisis clínico.</p>
         </div>
-        <div class="trust-card">
-          <div class="trust-icon">💙</div>
+        <div class="trust-card" data-reveal>
+          <div class="trust-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
           <h3>Atención personalizada</h3>
           <p>Cada paciente recibe un trato cálido, cercano y humano.</p>
         </div>
-        <div class="trust-card">
-          <div class="trust-icon">⏱️</div>
+        <div class="trust-card" data-reveal>
+          <div class="trust-icon"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
           <h3>Entrega oportuna</h3>
           <p>Resultados en tiempo y forma para que tomes decisiones a tiempo.</p>
         </div>
-        <div class="trust-card">
-          <div class="trust-icon">🔒</div>
+        <div class="trust-card" data-reveal>
+          <div class="trust-icon"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
           <h3>Confidencialidad</h3>
           <p>Tu información y resultados se manejan con total privacidad.</p>
         </div>
@@ -225,75 +285,21 @@
     </div>
   </section>
 
-  <!-- CONTACTO -->
-  <section class="section section-dark" id="contacto">
-    <div class="container contact-grid">
-      <div class="contact-info">
-        <p class="eyebrow eyebrow-light">Contacto</p>
-        <h2>Estamos para atenderte</h2>
-        <p class="lead-text lead-light">
-          Agenda tu estudio, resuelve tus dudas o solicita información sobre nuestros
-          servicios. Con gusto te atendemos.
-        </p>
-
-        <ul class="contact-list">
-          <li>
-            <span class="contact-icon">📍</span>
-            <div>
-              <strong>Ubicación</strong>
-              <p>Av. Lázaro Cárdenas 207, Col. Revolución, Uruapan, Michoacán</p>
-            </div>
-          </li>
-          <li>
-            <span class="contact-icon">📞</span>
-            <div>
-              <strong>Teléfono</strong>
-              <p><a href="tel:+524523071775">452 307 1775</a></p>
-            </div>
-          </li>
-          <li>
-            <span class="contact-icon">✉️</span>
-            <div>
-              <strong>Correo</strong>
-              <p><a href="mailto:adh.lab.upn@gmail.com">adh.lab.upn@gmail.com</a></p>
-            </div>
-          </li>
-          <li>
-            <span class="contact-icon">🕘</span>
-            <div>
-              <strong>Horario</strong>
-              <p>Lunes a viernes: 7:00 – 19:00&nbsp;h<br>Sábado: 7:00 – 14:00&nbsp;h</p>
-            </div>
-          </li>
-        </ul>
-
-        <div class="social-links">
-          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook de Laboratorio ADH" class="social-link">
-            <span aria-hidden="true">📘</span> Facebook
-          </a>
-          <a href="https://www.instagram.com/adhuruapan/" target="_blank" rel="noopener" aria-label="Instagram @adhuruapan" class="social-link">
-            <span aria-hidden="true">📷</span> @adhuruapan
-          </a>
-        </div>
+  <!-- CTA BANNER -->
+  <section class="cta-banner-wrap">
+    <div class="cta-banner" data-reveal="scale">
+      <div class="cta-banner-media">
+        <img src="https://images.unsplash.com/photo-1579165466741-7f35e4755660?auto=format&fit=crop&w=1600&q=80" alt="Muestra de sangre lista para análisis en laboratorio ADH">
       </div>
-
-      <div class="contact-form-wrap">
-        <form class="contact-form" id="contactForm">
-          <h3>Envíanos un mensaje</h3>
-          <div class="form-row">
-            <label for="name">Nombre completo</label>
-            <input type="text" id="name" name="name" placeholder="Tu nombre" required>
-          </div>
-          <div class="form-row">
-            <label for="phone">Teléfono</label>
-            <input type="tel" id="phone" name="phone" placeholder="10 dígitos" required>
-          </div>
-          <div class="form-row">
-            <label for="message">Mensaje</label>
-            <textarea id="message" name="message" rows="4" placeholder="Cuéntanos qué estudio necesitas" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block">Enviar por WhatsApp</button>
-        </form>
+      <div class="cta-banner-inner">
+        <div>
+          <h2>¿Listo para conocer más sobre tu salud?</h2>
+          <p>Agenda tu estudio hoy mismo o acércate a resolver tus dudas. Con gusto te atendemos con la calidez que nos caracteriza.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="/contacto" class="btn btn-primary btn-lg">Agenda tu estudio</a>
+          <a href="https://wa.me/524523071775?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20estudios" target="_blank" rel="noopener" class="btn btn-ghost-light btn-lg">Escribir por WhatsApp</a>
+        </div>
       </div>
     </div>
   </section>
@@ -302,28 +308,55 @@
 
 <!-- FOOTER -->
 <footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <img src="logos/ashlogoblanco.png" alt="ADH Análisis de Diagnóstico Humano" class="footer-logo">
-      <p>Diagnóstico y prevención de enfermedades con atención de calidad humana y personalizada.</p>
-    </div>
-    <div class="footer-links">
-      <h4>Navegación</h4>
-      <a href="#inicio">Inicio</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#estudios">Estudios</a>
-      <a href="#contacto">Contacto</a>
-    </div>
-    <div class="footer-contact">
-      <h4>Contacto</h4>
-      <p>Av. Lázaro Cárdenas 207, Col. Revolución, Uruapan, Mich.</p>
-      <p><a href="tel:+524523071775">452 307 1775</a></p>
-      <p><a href="mailto:adh.lab.upn@gmail.com">adh.lab.upn@gmail.com</a></p>
+  <div class="footer-bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+  </div>
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-brand-block" data-reveal>
+        <img src="/logos/ashlogoblanco.png" alt="ADH Análisis de Diagnóstico Humano" class="footer-logo">
+        <p class="footer-tagline">Diagnóstico y prevención con calidad humana, para cada etapa de tu salud.</p>
+        <p class="footer-sub">Laboratorio clínico en Uruapan, Michoacán. Atención de calidad humana y personalizada.</p>
+        <a href="/contacto" class="btn btn-primary footer-cta">
+          Agenda tu estudio
+          <svg class="icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+      <div class="footer-col" data-reveal>
+        <h4>Navegación</h4>
+        <a href="/#inicio">Inicio</a>
+        <a href="/#nosotros">Nosotros</a>
+        <a href="/servicios">Servicios</a>
+        <a href="/#confianza">Por qué ADH</a>
+        <a href="/contacto">Contacto</a>
+      </div>
+      <div class="footer-col" data-reveal>
+        <h4>Contacto</h4>
+        <p><svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Av. Lázaro Cárdenas 207, Col. Revolución, Uruapan, Mich.</p>
+        <a href="tel:+524523071775"><svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 452 307 1775</a>
+        <a href="mailto:adh.lab.upn@gmail.com"><svg class="icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> adh.lab.upn@gmail.com</a>
+      </div>
+      <div class="footer-col" data-reveal>
+        <h4>Síguenos</h4>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook de Laboratorio ADH">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/adhuruapan/" target="_blank" rel="noopener" aria-label="Instagram @adhuruapan">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="container">
       <p>&copy; <span id="year"></span> ADH — Análisis de Diagnóstico Humano. Todos los derechos reservados.</p>
+      <div class="footer-bottom-links">
+        <a href="/servicios">Servicios</a>
+        <a href="/contacto">Contacto</a>
+      </div>
     </div>
   </div>
 </footer>
@@ -332,22 +365,20 @@
 <div class="floating-actions">
   <a href="https://wa.me/524523071775?text=Hola%2C%20quiero%20información%20sobre%20sus%20estudios"
      class="fab fab-whatsapp" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
-    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true">
+    <svg class="icon" viewBox="0 0 32 32" fill="currentColor" stroke="none" aria-hidden="true">
       <path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.36.65 4.56 1.79 6.45L4 29l7.72-1.75a11.98 11.98 0 0 0 4.3.79c6.62 0 12.02-5.4 12.02-12.02C28.04 8.4 22.64 3 16.02 3zm0 21.8c-1.4 0-2.77-.36-3.98-1.03l-.29-.16-4.6 1.04 1.08-4.48-.19-.3a9.7 9.7 0 0 1-1.5-5.15c0-5.37 4.37-9.74 9.74-9.74s9.75 4.37 9.75 9.74c0 5.38-4.38 9.75-9.75 9.75h-.01zm5.35-7.3c-.29-.15-1.72-.85-1.98-.94-.27-.1-.46-.15-.65.15-.2.29-.75.94-.92 1.13-.17.2-.34.22-.63.08-.29-.15-1.23-.45-2.34-1.44-.86-.77-1.45-1.72-1.62-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.48.1-.2.05-.37-.02-.52-.08-.15-.65-1.57-.89-2.15-.24-.57-.48-.49-.65-.5h-.56c-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.44s1.05 2.83 1.19 3.03c.15.2 2.07 3.16 5.02 4.43.7.3 1.25.48 1.68.62.7.22 1.34.19 1.85.12.56-.08 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.13-.26-.2-.55-.35z"/>
     </svg>
   </a>
   <a href="tel:+524523071775" class="fab fab-call" aria-label="Llámanos">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
       <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.36 11.36 0 0 0 3.56.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.56 1 1 0 0 1-.25 1.02l-2.2 2.21z"/>
     </svg>
   </a>
   <button class="fab fab-top" id="backToTop" aria-label="Volver arriba">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
-      <path d="M12 6l-7 7 1.41 1.41L11 9.83V20h2V9.83l4.59 4.58L19 13z"/>
-    </svg>
+    <svg class="icon" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
   </button>
 </div>
 
-<script src="js/main.js"></script>
+<script src="/js/main.js"></script>
 </body>
 </html>

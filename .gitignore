@@ -5,3 +5,4 @@ dist/
 !.env.example
 .~lock.*
 .DS_Store
+.vercel
